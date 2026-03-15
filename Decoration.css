@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: linear-gradient(rgb(16, 142, 96), rgb(9, 121, 61), rgb(28, 104, 56));
+}
+
+::selection {
+    background-color: rgb(12, 216, 117);
+    color: white;
+}
+
+.main {
+    font-size: 10px;
+    margin-bottom: 50px;
+    font-family: DG Modal3at;
+    text-align: center;
+    background-image: radial-gradient(rgb(38, 183, 38), rgb(255, 255, 119));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: -4px 7px 2px rgb(22, 108, 49);
+}
+
+
+
+.Division {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.Division h1 {
+
+    font-size: 10px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+    color: rgb(35, 243, 136);
+
+
+}
+
+.Division p {
+    font-size: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-image: linear-gradient(rgb(205, 231, 36), rgb(31, 224, 179));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.Division img {
+    height: 100px;
+    width: 100px;
+
+}
+
+.Division button {
+    background-color: rgb(17, 183, 92);
+    color: rgb(255, 255, 255);
+    font-size: 5px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    border: none;
+    padding: 7px;
+    border-radius: 20px;
+    border-width: 0.4px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    border-style: groove;
+    border-color: rgb(27, 128, 77);
+}
+
+.Division button:hover {
+    background-color: rgb(14, 149, 64);
+}
+
+.Division a {
+    text-decoration: none;
+    color: rgb(8, 219, 222);
+}
+
+.video-btn {
+    background: #bcd70c;
+    color: white;
+    border: none;
+    padding: 5px 5px;
+    font-size: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    border-style: outset;
+    border-width: 0.8px;
+    object-position: fixed;
+    transition: 1s;
+    display: block;
+
+}
+
+.video-btn a {
+    text-decoration: none;
+    color: white;
+}
+
+.video-btn:hover {
+    background: #b8bb0d;
+}
+
+.show {
+    animation-name: vid;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+    animation-duration: 2s;
+
+    margin-bottom: 20px;
+    height: 18px;
+    border-left: rgb(234, 255, 0) 2px solid;
+    border-width: 60px;
+    border-radius: 20px;
+
+}
+
+.show:hover {
+    animation-play-state: paused;
+}
+
+@keyframes vid {
+
+    from {
+        border-left: rgb(234, 255, 0) 2px solid;
+
+        border-width: 0;
+    }
+
+    to {
+        border-left: rgb(234, 255, 0) 2px solid;
+        border-width: 60px;
+    }
+}
+
+
+
+/* mobile */
+
+@media (max-width: 480px) {
+
+    body {
+        width: 100%;
+        background: green;
+    }
+
+    .Division img {
+        height: 80px;
+        width: 80px;
+    }
+}

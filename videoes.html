@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        body {
+            background-color: black;
+        }
+
+        .video-bg {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .video-bg video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            transform: translate(-50%, -50%);
+            z-index: 1;
+        }
+
+        .video-bg .content {
+            position: relative;
+            z-index: 2;
+            color: white;
+            text-align: center;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+
+
+
+
+
+
+        /* Button style */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            padding: 12px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            color: white;
+            background-color: #ff4d6d;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            /* remove underline */
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #ff1a3c;
+        }
+
+        /* Icon inside button */
+        .btn i {
+            margin-left: 10px;
+        }
+    </style>
+    <div class="video-bg">
+        <video autoplay muted loop>
+            <source src="video1.mp4" type="video/mp4">
+        </video>
+
+        <div class="content">
+            <h1>Welcome to Nature</h1>
+            <p>Relax and enjoy the view</p>
+        </div>
+    </div>
+
+    <div class="video-bg">
+        <video autoplay muted loop>
+            <source src="video5.mp4" type="video/mp4">
+        </video>
+
+        <div class="content">
+            <h1>Welcome to Nature</h1>
+            <p>Relax and enjoy the view</p>
+        </div>
+    </div>
+    <div class="video-bg">
+        <video autoplay muted loop>
+            <source src="video2.mp4" type="video/mp4">
+        </video>
+
+        <div class="content">
+            <h1>Welcome to Nature</h1>
+            <p>Relax and enjoy the view</p>
+        </div>
+    </div>
+    <div class="video-bg">
+        <video autoplay muted loop>
+            <source src="video3.mp4" type="video/mp4">
+        </video>
+
+        <div class="content">
+            <h1>Welcome to Nature</h1>
+            <p>Relax and enjoy the view</p>
+        </div>
+    </div>
+    <div class="video-bg">
+        <video autoplay muted loop>
+            <source src="video4.mp4" type="video/mp4">
+        </video>
+
+        <div class="content">
+            <h1>Welcome to Nature</h1>
+            <p>Relax and enjoy the view</p>
+        </div>
+    </div>
+
+
+
+    <!-- Button linking to another page -->
+    <a href="Buttons.html" class="btn">
+        Go to Next Page <i class="fas fa-arrow-right"></i>
+    </a>
+
+</body>
+
+</html>
